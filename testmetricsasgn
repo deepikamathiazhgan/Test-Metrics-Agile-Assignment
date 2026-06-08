@@ -1,0 +1,69 @@
+1) Test Metrics & Agile Assignment:
+Software testing plays a vital role in ensuring the quality and reliability of software applications.
+Test Metrics and Agile methodology are important concepts that help teams measure testing effectiveness and deliver high-quality software in a timely manner.
+
+What are Test Metrics?
+
+Test Metrics are numerical indicators used to measure the progress, quality, productivity, and effectiveness of software testing activities.
+They provide valuable information about the testing process and help stakeholders make informed decisions.
+
+Importance of Test Metrics
+Measure testing progress and performance.
+Track product quality and defect trends.
+Identify risks and areas requiring improvement.
+Support project planning and decision-making.
+Improve overall testing efficiency.
+Common Test Metrics
+1. Test Case Execution Metrics
+Total Test Cases
+Executed Test Cases
+Passed Test Cases
+Failed Test Cases
+Blocked Test Cases
+2. Defect Metrics
+Total Defects Found
+Defect Density
+Defect Leakage
+Defect Rejection Rate
+Defect Severity Distribution
+3. Coverage Metrics
+Requirement Coverage
+Test Coverage
+Code Coverage
+
+2). Agile Methodology :
+Agile is a software development methodology that focuses on iterative development, continuous feedback, collaboration, and rapid delivery of software. 
+Work is divided into small iterations called sprints, allowing teams to adapt quickly to changing requirements.
+
+Agile Principles
+Customer satisfaction through early and continuous delivery.
+Welcome changing requirements.
+Frequent delivery of working software.
+Close collaboration between developers and testers.
+Continuous improvement through feedback.
+Agile Testing
+
+Agile testing is performed continuously throughout the development lifecycle. 
+Testers work closely with developers and business stakeholders to ensure quality at every stage of development.
+
+Key Features of Agile Testing
+Continuous Testing
+Early Defect Detection
+Automation Support
+Faster Feedback
+Improved Collaboration
+Role of Test Metrics in Agile
+
+Test metrics help Agile teams:
+
+Monitor sprint progress.
+Track testing activities.
+Measure product quality.
+Identify bottlenecks and risks.
+Improve team productivity and performance.
+Benefits of Using Test Metrics in Agile
+Better visibility into project status.
+Improved software quality.
+Faster issue resolution.
+Enhanced team collaboration.
+Data-driven decision making.
